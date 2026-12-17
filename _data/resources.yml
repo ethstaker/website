@@ -152,10 +152,10 @@
   title: "EthStaker's guides"
   description: "Guides related to staking. Monitoring, alerting, joining testnets"
   categories: ethstaker, guide
-- link: "https://ethstaker.org/mev-relay-list"
-  title: "EthStaker's MEV relay list"
-  description: "An EthStaker-maintained list of available MEV relays"
-  categories: ethstaker, mev
+- link: "https://ethstaker.org/epbs-relay-list"
+  title: "EthStaker's ePBS relay list"
+  description: "An EthStaker-maintained list of available ePBS relays"
+  categories: ethstaker, mev, epbs
 - link: "https://github.com/ethstaker/ethstaker-guides/blob/main/monitoring.md"
   title: "How to: Monitor your validator"
   description: "Remy Roy's guide on how to monitor your Ethereum validator. Uses Prometheus / Node Exporter / Grafana"
@@ -310,10 +310,6 @@
   title: "How to: Join the Zhejiang testnet (Geth/Lighthouse)"
   description: "This guide is meant for people with little or some experience in running Ethereum clients and using the command-line interface (CLI)."
   categories: guide
-- link: "https://github.com/ethstaker/ethstaker-guides/blob/main/MEV-relay-list.md"
-  title: "MEV relay list for Mainnet"
-  description: "A list of MEV relays for the Ethereum Mainnet network"
-  categories: ethstaker, guide
 - link: "https://www.mevboost.org/"
   title: "Mevboost"
   description: "Tracking MEV-Boost relays and block builders"

@@ -1,15 +1,16 @@
 ---
 layout: markdown
-title: MEV Relay List
-permalink: /mev-relay-list
+title: ePBS Relay List
+permalink: /epbs-relay-list
+redirect_from: /mev-relay-list
 
 buttons:
-- link: 'https://github.com/ethstaker/ethstaker-knowledgebase/blob/main/docs/guides/MEV-relay-list.md'
+- link: 'https://github.com/ethstaker/ethstaker-knowledgebase/blob/main/docs/guides/epbs-relay-list.md'
   text: Contribute {{site.data.icons.github}}
 ---
 
 
-{%- assign markdown = "https://raw.githubusercontent.com/ethstaker/ethstaker-knowledgebase/refs/heads/main/docs/guides/MEV-relay-list.md" | getres | forceencode -%}
+{%- assign markdown = "https://raw.githubusercontent.com/ethstaker/ethstaker-knowledgebase/refs/heads/main/docs/guides/epbs-relay-list.md" | getres | forceencode -%}
 
 
 

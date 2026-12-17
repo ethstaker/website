@@ -92,6 +92,8 @@ This data is pulled from _data/resources.yml
                 <input class="form-check-input" name="filter" type="checkbox" id="inlineCheckbox{{forloop.index}}" value="{{category}}" onchange="search()">
                 {%- if all_cap_categories contains category -%}
                   <label class="form-check-label" for="inlineCheckbox{{forloop.index}}">{{category | upcase}}</label>
+                {%- elsif category == "epbs" -%}
+                  <label class="form-check-label" for="inlineCheckbox{{forloop.index}}">ePBS</label>
                 {%- else -%}
                   <label class="form-check-label" for="inlineCheckbox{{forloop.index}}">{{category | capitalize}}</label>
                 {%- endif -%}

@@ -24,8 +24,8 @@
 - title: Penalties
   link: /staking-penalties
   icon: activity
-- title: MEV Relays
-  link: /mev-relay-list
+- title: ePBS Relays
+  link: /epbs-relay-list
   icon: boxes
 - title: Checkpoints
   link: https://eth-clients.github.io/checkpoint-sync-endpoints/
