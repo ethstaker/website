@@ -5,9 +5,11 @@ permalink: /staker-console
 subheader: "An open-source web app for managing your Ethereum validators: deposit, top up, upgrade, consolidate, withdraw and exit, all from one place."
 
 buttons:
+- link: 'https://console.ethstaker.cc/'
+  text: Open Staker Console
+  primary: true
 - link: 'https://github.com/ethstaker/staker-console'
   text: View on GitHub {{site.data.icons.github}}
-  primary: true
 - link: 'https://github.com/sigp/public-audits/blob/master/reports/ethstaker/Sigma_Prime_EthStaker_Staker_Console_v2_Security_Assessment_Report_v2_0.pdf'
   text: Security Audit
 ---
@@ -37,7 +39,7 @@ Staker Console is free, open source (GPL-3.0) and supports Ethereum mainnet and 
 
 Staker Console completed a security audit by [Sigma Prime](https://sigmaprime.io/) in August 2026. You can read the [full report](https://github.com/sigp/public-audits/blob/master/reports/ethstaker/Sigma_Prime_EthStaker_Staker_Console_v2_Security_Assessment_Report_v2_0.pdf).
 
-Always check that you are on the official site before connecting your wallet, and carefully review every transaction before signing it. Actions such as upgrading credentials, consolidating and exiting are irreversible.
+Always check that you are on the official site, [console.ethstaker.cc](https://console.ethstaker.cc/), before connecting your wallet, and carefully review every transaction before signing it. Actions such as upgrading credentials, consolidating and exiting are irreversible.
 
 ## Need help?
 
